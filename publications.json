@@ -1,6 +1,17 @@
 {
   "publications": [
     {
+      "title": "PufferDrive 2.0: A fast and friendly driving simulator for training and evaluating RL agents",
+      "authors": ["Daphne Cornelisse", "Spencer Cheng", "Pragnay Mandavilli", "Julian Hunt", "Kevin Joseph", "Waël Doulazmi", "Valentin Charraut", "Aditya Gupta", "Joseph Suarez", "Eugene Vinitsky"],
+      "venue": "EMERGE Lab & Puffer.ai, Dec 2025",
+      "thumbnail": "images/pufferdrive.jpg",
+      "award": "",
+      "links": {
+        "project": "https://emerge-lab.github.io/PufferDrive/pufferdrive-2.0.html",
+        "code": "https://github.com/Emerge-Lab/PufferDrive"
+      }
+    },
+    {
       "title": "On a probabilistic global optimizer derived from the Walker slice sampling",
       "authors": ["Aditya Gupta", "Souvik Das", "Debasish Chatterjee"],
       "venue": "arXiv preprint",
