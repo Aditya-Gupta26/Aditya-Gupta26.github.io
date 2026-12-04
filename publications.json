@@ -1,6 +1,17 @@
 {
   "publications": [
     {
+      "title": "OpenGigaflow: Zero-Shot SoTA planner for self-driving",
+      "authors": ["Valentin Charraut", "Bernhard Jaeger", "Victor Bares", "Waël Doulazmi", "Aditya Gupta", "Riccardo Savorgnan", "Yvonne Wu", "Pragnay Mandavilli", "Thibault Buhet", "Andreas Geiger", "Eugene Vinitsky"],
+      "venue": "Valeo, KE:SAI & EMERGE Lab, Dec 2026",
+      "thumbnail": "images/opengigaflow.jpg",
+      "award": "",
+      "links": {
+        "code": "https://github.com/OpenGigaflow/OpenGigaflow",
+        "blog": "https://opengigaflow.github.io/blog/announcing-opengigaflow.html"
+      }
+    },
+    {
       "title": "PufferDrive 2.0: A fast and friendly driving simulator for training and evaluating RL agents",
       "authors": ["Daphne Cornelisse", "Spencer Cheng", "Pragnay Mandavilli", "Julian Hunt", "Kevin Joseph", "Waël Doulazmi", "Valentin Charraut", "Aditya Gupta", "Joseph Suarez", "Eugene Vinitsky"],
       "venue": "EMERGE Lab & Puffer.ai, Dec 2025",

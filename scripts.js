@@ -181,6 +181,14 @@ function createPublicationElement(publication) {
       links.appendChild(projectLink);
     }
 
+    if (publication.links.blog) {
+      const blogLink = document.createElement('a');
+      blogLink.href = publication.links.blog;
+      blogLink.target = '_blank';
+      blogLink.textContent = '[Blog]';
+      links.appendChild(blogLink);
+    }
+
     content.appendChild(links);
   }
 
